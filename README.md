@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 ¡Hola! Soy Iñaki Martinez Ludueña  
 
-<!--
-**martinezludu/martinezludu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bienvenido a mi perfil de GitHub 🚀  
 
-Here are some ideas to get you started:
+## 👨‍💻 Sobre mí
+- 🎓 Estudiante de **Licenciatura en Sistemas** en la UNLa.  
+- 💼 Trabajo en el área de **Soporte IT** (centrales telefónicas(Asterisk), SQL Server y demas).  
+- 🔧 Experiencia con **Java, Spring Boot, Python, React, Next.js y SQL**.  
+- 📊 Me interesa la **automatización, IA aplicada y gestión de datos**.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Proyectos en los que estoy trabajando
+- **ClubFlow** → plataforma web para clubes deportivos (gestión de turnos, CRM de socios, comunicación interna y automatizaciones con n8n y GPT).  
+- **Huinca Ruca System** → sistema de gestión para un Sociedad sin Fines de Lucro con integración a Google Sheets, emisión de carnets y recordatorios automáticos.  
+- **Aprendizaje en Python y Flask** → construyendo proyectos escalables paso a paso.  
+
+## 🛠️ Tecnologías y herramientas
+- **Lenguajes**: Java, Python, C, JavaScript, SQL.  
+- **Frameworks**: Spring Boot, Flask, Next.js, React.  
+- **Bases de datos**: MySQL, SQL Server, Supabase.  
+- **Otros**: Docker, Render, Railway, Git/GitHub, n8n, APIs REST.  
+
+## 📫 Cómo contactarme
+- 📧 [Email](mailto:martinezluduenainaki@gmail.com)  
+- 💼 [LinkedIn](https://www.linkedin.com/in/iñakimartinezl)  
+
